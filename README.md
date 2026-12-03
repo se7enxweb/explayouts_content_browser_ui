@@ -220,3 +220,5 @@ Use our support systems
   [Exponential Layouts Content Browser UI: Issue Tracker](https://github.com/se7enxweb/explayouts_content_browser_ui/issues)
 - For commercial support and custom development please visit
   [se7enx.com](https://se7enx.com)
+
+**Official status:** Officially Supported for Exponential 6.
